@@ -1,1 +1,1 @@
-[Introduction](Home.md)
+[Introduction](wiki)
