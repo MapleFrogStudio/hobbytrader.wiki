@@ -1,0 +1,1 @@
+Module to download price data from the Yahoo Finance API using the yfinance package.
