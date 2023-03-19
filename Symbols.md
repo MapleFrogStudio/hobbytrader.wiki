@@ -6,11 +6,13 @@ The data grabbed can then be used to build a list of stock symbols to download h
 The wikipedia page for the  List of [S&P 500 companies](https://en.wikipedia.org/wiki/List_of_S%26P_500_companies#S&P_500_component_stocks) contains the following table
 ![Wikipedia Table](images/sp500table.png "S&P 500 Companies")    
   
-> df = symbols.grab_SP500_from_wikipedia()  
+| Function   | Description   |
+|:----      |:---           |
+| grab_SP500_from_wikipedia() | Grabs stock symbols list for S&P500 from Wikipedia page|
 
 This function will return a DataFrame containing 8 columns from the wikipedia table plus a Yahoo column that converts any '.' to '-' to be compatible with the Yahoo Finance API.  
 
-Check out the [symbols_sp500.py](https://github.com/MapleFrogStudio/hobbytrader/tree/main/examples) to see how to use this feature.  
+> Example: [symbols_sp500.py](https://github.com/MapleFrogStudio/hobbytrader/tree/main/examples)  
 
 ## Maple Frog Studio Github DATASET  
 The Maple Frog Stuio team hosts predefined lists of stock symbols on a dedicated github [repository](https://github.com/MapleFrogStudio/DATASETS). These lists are not maintained regularly and are provided as is with garantee of data quality.  
@@ -28,4 +30,4 @@ The following functions return a Symbols DataFrame with curated Yahoo column tha
 | grab_tsx_stocks_from_github_mfs_dataset() | Grabs stock symbols list for the TSX |
 | grab_nasdaq_sector_from_github_mfs_dataset(sector='Energy') | Grabs stock symbols list for a sector of the NASDAQ Exchange |
 
-Check out the [symbols_github.py](https://github.com/MapleFrogStudio/hobbytrader/tree/main/examples) example to see how to get a symbols list from these functions.
+> Example: [symbols_github.py](https://github.com/MapleFrogStudio/hobbytrader/tree/main/examples)
