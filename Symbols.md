@@ -15,7 +15,7 @@ This function will return a DataFrame containing 8 columns from the wikipedia ta
 > Example: [symbols_sp500.py](https://github.com/MapleFrogStudio/hobbytrader/tree/main/examples)  
 
 ## Maple Frog Studio Github DATASET  
-The Maple Frog Studio team hosts predefined lists of stock symbols on a dedicated github [repository](https://github.com/MapleFrogStudio/DATASETS). These lists are not maintained regularly and are provided as is with garantee of data quality.  
+The Maple Frog Studio team hosts predefined lists of stock symbols on a dedicated github [repository](https://github.com/MapleFrogStudio/DATASETS). These lists are not maintained regularly and are provided as is without any garantee of data quality.  
 
 | Folder   | Description   |
 |:----      |:---           |
