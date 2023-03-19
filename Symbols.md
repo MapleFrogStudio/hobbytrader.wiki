@@ -18,14 +18,14 @@ This function will return a DataFrame containing 8 columns from the wikipedia ta
 The Maple Frog Studio team hosts predefined lists of stock symbols on a dedicated github [repository](https://github.com/MapleFrogStudio/DATASETS). These lists are not maintained regularly and are provided as is without any garantee of data quality.  
 
 | Folder   | Description   |
-|:----      |:---           |
+|:---      |:---           |
 | [STOCK-SYMBOLS](https://github.com/MapleFrogStudio/DATASETS/tree/main/STOCK_SYMBOLS)  | YAHOO : Registry of MFS curated lists of stock symbols as CSV files |
 | [STOCK-SYMBOLS](https://github.com/MapleFrogStudio/DATASETS/tree/main/STOCK_SYMBOLS)  | TO_SORT : Raw CSV files downloaded from different sources (No data quality) |
 | [DAILY](https://github.com/ranaroussi/yfinance)  | Daily minute price data from Yahoo API, may have duplicate days and symbols, data cleaning is required on load |
 
 The following functions return a Symbols DataFrame with curated Yahoo column that can be passed directly tp the yfinance API.
 | Function   | Description   |
-|:----      |:---           |
+|:---      |:---           |
 | grab_SP500_from_github_mfs_dataset() | Grabs stock symbols list for S&P500|
 | grab_tsx_stocks_from_github_mfs_dataset() | Grabs stock symbols list for the TSX |
 | grab_nasdaq_sector_from_github_mfs_dataset(sector='Energy') | Grabs stock symbols list for a sector of the NASDAQ Exchange |
