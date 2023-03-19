@@ -1,2 +1,2 @@
-[Introduction](https://github.com/MapleFrogStudio/hobbytrader/wiki)
-[Symbols](https://github.com/MapleFrogStudio/hobbytrader/wiki/Symbols)
+[Introduction](https://github.com/MapleFrogStudio/hobbytrader/wiki)  
+[Symbols](https://github.com/MapleFrogStudio/hobbytrader/wiki/Symbols)  
