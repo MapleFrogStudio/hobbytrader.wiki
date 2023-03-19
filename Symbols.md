@@ -17,8 +17,9 @@ The Maple Frog Stuio team hosts predefined lists of stock symbols on a dedicated
 
 | Folder   | Description   |
 |:----      |:---           |
-| [STOCK-SYMBOLS](https://github.com/MapleFrogStudio/DATASETS/tree/main/STOCK_SYMBOLS)  | Registry of MFS curated lists of stock symbols as CSV files |
-| [DAILY](https://github.com/ranaroussi/yfinance)  | Registry of MFS curated lists of stock symbols as CSV files |
+| [STOCK-SYMBOLS](https://github.com/MapleFrogStudio/DATASETS/tree/main/STOCK_SYMBOLS)  | YAHOO : Registry of MFS curated lists of stock symbols as CSV files |
+| [STOCK-SYMBOLS](https://github.com/MapleFrogStudio/DATASETS/tree/main/STOCK_SYMBOLS)  | TO_SORT : Raw CSV files downloaded from different sources (No data quality) |
+| [DAILY](https://github.com/ranaroussi/yfinance)  | Daily minute price data from Yahoo API, may have duplicate days and symbols, data cleaning is required on load |
 
 The following functions return a Symbols DataFrame with curated Yahoo column that can be passed directly tp the yfinance API.
 | Function   | Description   |
