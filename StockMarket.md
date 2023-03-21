@@ -41,5 +41,26 @@ Since stock market prices fluctuate all the time during trading hours including 
 |2023-03-17 15:58:00 | 180.059998 | 180.130005 | 179.990005 | 180.000000 | 180.000000 |  433365 |
 |2023-03-17 15:59:00 | 180.000000 | 180.110001 | 179.960007 | 180.110001 | 180.110001 | 1163438 |
   
-A candlestick is a grapĥical representation of the day's (or any timeframe for example our table shows minutes) Open, High, Low, Close prices.  
-![CandleSticks](images/candlesticks.PNG "Candlesticks")
+A candlestick is a grapĥical representation of the day's (or any timeframe) Open, High, Low, Close prices.  
+![CandleSticks](images/candlesticks.PNG "Candlesticks")  
+
+Green Candles represent days when price went up.
+Red Candles represent days when price went down.
+A candlestick chart displays a candle for every day of trading, the display of multiple candles on a chart shows trends in price movement.  
+
+One popular online charting platform is [TradingView](https://www.tradingview.com/chart/) where the price of Apple's stock should look like this.
+![TradingViewAAPL](images/tradingview-appl.png)  
+
+### Candlesticks  
+<table border="0">
+
+ <tr>
+    <td>
+        <img src="images/candlestick.png" width="500px">
+    </td>
+    <td>
+    Candlesticks always have on opening price for the day. If trading during closed above the opening price, the candle is green, if the trading during during the day close below the opening price the candle will be red
+    </td>
+ </tr>
+</table>
+
