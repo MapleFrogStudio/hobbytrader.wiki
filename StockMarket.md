@@ -21,7 +21,8 @@ Yahoo finance lists information for many exchanges in the world so some symbols 
 | Canada | Toronto STock Exchange (TSX) | .TO |
 | Canada | TSX Venture Exchange (TSXV) | .V |
 | United Kingdom | London Stock Exchange (LSE) | .L |
-| Australia | Australian Stock Exchange (ASX) | .AX |
+| Australia | Australian Stock Exchange (ASX) | .AX |  
+  
 One important point to note if any stock symbols have a perido (.) they must be replaced with an hyphen (-)  
 
 ### Prices  
