@@ -4,7 +4,7 @@
 [Candlesticks](https://github.com/MapleFrogStudio/hobbytrader/wiki/CandleSticks)
 ### Modules
 [Symbols](https://github.com/MapleFrogStudio/hobbytrader/wiki/Symbols)  
-[Yahoo (not ready)](https://github.com/MapleFrogStudio/hobbytrader/wiki/Yahoo)  
+[Yahoo](https://github.com/MapleFrogStudio/hobbytrader/wiki/Yahoo)  
 
 ### Examples
 [Example usage](https://github.com/MapleFrogStudio/hobbytrader/wiki/Examples)
