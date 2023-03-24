@@ -1,7 +1,7 @@
 Examples are available in the Examples folder. Simple scripts provide some code snipets on how to call module features/functions. Please run examples from your root folder so all packages can be loaded properly.     
 
 ## Symbols
-***.images\symbols_sp500.py***  
+Example #1 [ ***.images\symbols_sp500.py*** ] 
 
 Grab symbols from WIKIPEDIA's S&P500 page listing all companies in the indice.  
 > symbols.grab_SP500_from_wikipedia()  
@@ -18,7 +18,7 @@ Returns a Pandas Dataframe containing the following columns:
   
   The example prints the column names, part of the Pandas Dataframe (see code block above), a formated printout of all the company information and a python list of the stock symbols to be used in other function calls.  
 
-  ***.images\symbols_github.py***  
+  Example #2 [ ***.images\symbols_github.py***  ]  
   Grab symbols from Maple Frog Studio's github DATASET repository. These are static CSV files that contain lists of stock symbols.  
   
   Remove the comment character (#) in of the appropriate lines to run the specific demo you are interested in.   
