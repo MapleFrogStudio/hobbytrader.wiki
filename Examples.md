@@ -16,7 +16,7 @@ Returns a Pandas Dataframe containing the following columns:
 502    ZTS                Zoetis             Health Care                     Pharmaceuticals  Parsippany, New Jersey  2013-06-21  1555280    1952   ZTS
 ```
   
-  The example prints the columns names, the last rows of the Pandas Dataframe, a formated printout of all the company information and a python list of the stock symbols to be used in other function calls.  
+  The example prints the column names, part of the Pandas Dataframe (see code block above), a formated printout of all the company information and a python list of the stock symbols to be used in other function calls.  
 
   ***.images\symbols_github.py***  
   Grab symbols from Maple Frog Studio's github DATASET repository. These are static CSV files that contain lists of stock symbols.  
