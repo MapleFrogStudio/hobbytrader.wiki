@@ -1,4 +1,3 @@
-# Examples  
 Examples are available in the Examples folder. Simple scripts provide some code snipets on how to call module features/functions. Please run examples from your root folder so all packages can be loaded properly.     
 
 ## Symbols
