@@ -18,6 +18,8 @@ Returns a Pandas Dataframe containing the following columns:
   
   The example prints the column names, part of the Pandas Dataframe (see code block above), a formated printout of all the company information and a python list of the stock symbols to be used in other function calls.  
 
+---  
+
   Example #2 [ ***.images\symbols_github.py***  ]  
   Grab symbols from Maple Frog Studio's github DATASET repository. These are static CSV files that contain lists of stock symbols.  
   
