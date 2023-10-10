@@ -1,9 +1,9 @@
 [Introduction](https://github.com/MapleFrogStudio/hobbytrader/wiki)  
-### Concepts  
-[Stock Market](https://github.com/MapleFrogStudio/hobbytrader/wiki/StockMarket)  
-[Candlesticks](https://github.com/MapleFrogStudio/hobbytrader/wiki/CandleSticks)
+
+[Stock Market concepts](https://github.com/MapleFrogStudio/hobbytrader/wiki/StockMarket)  
+[Candlesticks concpets](https://github.com/MapleFrogStudio/hobbytrader/wiki/CandleSticks)
 ### Modules
-[Symbols](https://github.com/MapleFrogStudio/hobbytrader/wiki/Symbols)  
+[Scrapper](https://github.com/MapleFrogStudio/hobbytrader/wiki/Symbols)  
 [Yahoo](https://github.com/MapleFrogStudio/hobbytrader/wiki/Yahoo)  
 
 ### Examples
