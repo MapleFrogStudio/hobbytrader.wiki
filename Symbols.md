@@ -1,3 +1,5 @@
+>**TODO: Move this information to scrappers page** 
+
 Module to grab lists of predefined symbols from different sources (Wikipedia or github datasets)  
 The pandas [.read_html](https://pandas.pydata.org/docs/reference/api/pandas.read_html.html) or [.read_csv](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html) functions are used to capture the target date and store it as a columnar DataFrame..  
 The data grabbed can then be used to build a list of stock symbols to download historical price data later on.
